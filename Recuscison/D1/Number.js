@@ -72,6 +72,7 @@ function Calulate(num, pow) {
 }
 console.log(Calulate(3, 4));
 
+//hehe
 // Fibonnaci NUmber:::
 function Fibo(number) {
 
